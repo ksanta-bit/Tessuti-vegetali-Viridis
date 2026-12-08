@@ -1,0 +1,13 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Laboratorio dei tessuti vegetali</title><link rel="stylesheet" href="stile.css"><link rel="stylesheet" href="laboratorio.css"><script src="tavole.js" defer></script><script src="laboratorio.js" defer></script></head>
+<body class="immersive">
+<a class="skip" href="#main">Salta al laboratorio</a>
+<header class="mast"><div class="wrap"><div class="school"><img src="img/logo.png" alt="Logo della scuola" width="34" height="38"><div><b>I.I.S. 8 Marzo – K. Lorenz · Mirano</b><br><span>Agrobiologia · 1ª ATL e 1ª BTL · Prof. Gianluca Simonetti</span></div></div><nav aria-label="Materiali"><a href="index.html">Torna allo studio</a><a href="I_tessuti_vegetali_dispensa.pdf">Dispensa</a></nav></div></header>
+<main class="wrap" id="main">
+<header class="lab-top"><h1>Laboratorio dei tessuti</h1><p>Esplora le figure con i punti numerati, poi passa alla sfida per riconoscere le strutture dalla loro posizione o funzione.</p></header>
+<div class="lab-control"><label for="vista">Scegli una tavola</label><select id="vista" aria-controls="tavola"></select><div class="mode-control" aria-label="Modalità"><button class="lab-button" id="esplora" aria-pressed="true">Esplora</button><button class="lab-button" id="sfida" aria-pressed="false">Sfida</button></div></div>
+<div class="lab-figure">
+<figure><div class="board" id="tavola"></div><figcaption id="didascalia">Modello illustrativo senza scala. Ogni freccia termina nel punto della figura da osservare.</figcaption></figure>
+<section id="scheda" class="lab-note" aria-labelledby="nome-tavola"><h2 id="nome-tavola"></h2><p class="status" id="avanzamento"></p><h3 id="richiesta" tabindex="-1"></h3><p id="testo"></p><p id="riscontro" class="live" role="status" aria-live="polite"></p><div class="lab-actions"><button class="lab-button secondary" id="indizio" hidden>Indizio</button><button class="lab-button" id="avanti" hidden>Prossima domanda</button><button class="lab-button secondary" id="ricomincia" hidden>Ricomincia</button></div></section>
+</div>
+<noscript><p>Attiva JavaScript per esplorare le figure e giocare. La guida di studio e la dispensa sono accessibili dai collegamenti in alto.</p></noscript>
+</main><footer class="wrap lab-foot">Viridis · Modulo 3 · Unità 1 · § 2 · pp. 161–168</footer></body></html>
